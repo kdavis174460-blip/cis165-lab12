@@ -29,9 +29,9 @@ Restored it back to its original values, even though the test table also records
  | Same Program 2 array, target 0  | 0 values below target.  | 0 values below target. | Match |
  | Same Program 2 array, target 200  | 10 values below target.  |10 values below target. | Match |
  | [14,2,19,7,11] | Smallest Value: 2; Largest Value: 19 | Smallest Value: 2; Largest Value: 19 | Match |
-| [4,12,6,20,8,2,15,10,3,18] | Target 10; Expected count:5  |  | Match |
+| [4,12,6,20,8,2,15,10,3,18] | Target 10; Values below target: 5 | Target 10; Values below target: 5 | Match |
 |90,68,49,93,89 | Smallest Value: 49; Largest Value: 93  | Smallest Value: 49; Largest Value: 93| Match |
-  | 10 values below target.  |10 values below target. | Match |
+| 94,86,54,74,88,57,75,71,3,36  | Target: 10; Values below target: 1 | Target: 10; Values below target: 1 | Match |
 
 
 # How To Run The Program 
