@@ -17,8 +17,7 @@ Course section: CIS-165-W099
     (5) Display the array, target, and count with clear labels 
 	
 # Test Table 
-Restored it back to its original values, even though the test table also records other values. Ran it again after restoring it to its assigned values. 
-
+Restored it back to random generation, even though the test table also shows fixed arrays. Ran it again after restoring it.
 
 | Value Used | Expected Results | Actual Output | Match or Fix |
 | --- | --- | --- |  --- |
@@ -41,9 +40,10 @@ Restored it back to its original values, even though the test table also records
 
 # Explanation 
 **Why should minimum and maximum start with an actual array element?**
-
+The minimum and maximum should start with an actual array element to make sure the comparison functions correctly. 
 **How do your for-loop bounds match the array sizes?**
-
+My for-loop bounds match the array sizes by using int i = SIZE; i < SIZE; i++. For the first program, the SIZE equals to 5, while for program 2, it is 10. 
 **Why does the count use < rather than <=, and when is the counter initialized?**
-
+The count uses < rather than <= because the values that are equal to the target should not be counted. The counter starts at zero before the counting loop starts.
 **What do your zero-match, all-match, and repeated-value tests check?**
+The zero-match test ensures that the program correctly returns zero when none of the values qualify. The all-match test checks that all the elements are counted even when the values are below the target. The repeated-value test verifies that the minimum and maximum are still right when every array element is the same. 
