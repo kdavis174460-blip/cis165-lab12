@@ -3,7 +3,7 @@ Name: Kamryn Davis
 
 Course section: CIS-165-W099
 # Step-by-Step Process
-  	rarray_min_max_.cpp 
+  	array_min_max.cpp 
     (1) Declare an integer array of 5 elements named values     
   	(2) Use rand() and for loop 
   	(3) Use for loop to find the largest and smallest array values 
@@ -28,9 +28,9 @@ Restored it back to its original values, even though the test table also records
  | Program 2: [8,10,125,17,50,5,13,138,87,90], target 10| 2 values below target; 10 itself is excluded. | 2 below;10 itself excluded  | Match |
  | Same Program 2 array, target 0  | 0 values below target.  | 0 values below target. | Match |
  | Same Program 2 array, target 200  | 10 values below target.  |10 values below target. | Match |
- |   |   |  | Match |
-|  |   |  | Match |
- | 10 values below target.  |10 values below target. | Match |
+ | [14,2,19,7,11] | Smallest Value: 2; Largest Value: 19 | Smallest Value: 2; Largest Value: 19 | Match |
+| [4,12,6,20,8,2,15,10,3,18] | Target 10; Expected count:5  |  | Match |
+|90,68,49,93,89 | Smallest Value: 49; Largest Value: 93  | Smallest Value: 49; Largest Value: 93| Match |
   | 10 values below target.  |10 values below target. | Match |
 
 
