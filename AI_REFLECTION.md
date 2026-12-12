@@ -8,7 +8,7 @@ One suggestion I used was making sure it for loop runs smoothly and count the ar
 
 3.) Verification: Identify a specific output comparison, test, warning, or compiler result you used.
 
-By using the original example, I was able to check. Along with my additional array with repeated or negative values.
+By using the original example, I was able to check. Along with my additional array with repeated/negative values.
 
 4.) Learning: Explain one thing you can now do or describe yourself and one thing you still need to practice.
 
