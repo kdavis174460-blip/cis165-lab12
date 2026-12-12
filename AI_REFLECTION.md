@@ -12,4 +12,4 @@ By using the original example, I was able to check. Along with my additional arr
 
 4.) Learning: Explain one thing you can now do or describe yourself and one thing you still need to practice.
 
-One thing I can do now is use a for loop. However, one thing I still need to practice is arrays. 
+One thing I can do now is use a for loop and compare when a value is below a certain target. However, one thing I still need to practice is arrays. 
