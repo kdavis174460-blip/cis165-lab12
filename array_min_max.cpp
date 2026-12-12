@@ -19,16 +19,13 @@ int main()
 
     int values[SIZE];
 
-    // Seed the random number generator
     srand(static_cast<unsigned int>(time(0)));
 
-    // Populate the array with random values
     for (int i = 0; i < SIZE; i++)
     {
         values[i] = rand() % (MAX_VALUE - MIN_VALUE + 1) + MIN_VALUE;
     }
 
-    // Display the array
     cout << "Array values: ";
     for (int i = 0; i < SIZE; i++)
     {
@@ -36,11 +33,9 @@ int main()
     }
     cout << endl;
 
-    // Initialize minimum and maximum
     int smallest = values[0];
     int largest = values[0];
 
-    // Find the smallest and largest values
     for (int i = 1; i < SIZE; i++)
     {
         if (values[i] < smallest)
@@ -54,7 +49,6 @@ int main()
         }
     }
 
-    // Display the results
     cout << "Smallest value: " << smallest << endl;
     cout << "Largest value: " << largest << endl;
 
