@@ -51,7 +51,6 @@ int main()
             count++;
         }
     }
-
     
     cout << "Target: " << target << endl;
     cout << "Values below target: " << count << endl;
